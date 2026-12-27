@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e9e1d5">
+  <meta name="description" content="MONO ATELIER — specialty coffee, авторские напитки и пространство для вдохновения.">
+  <title>MONO ATELIER — Coffee & Rituals</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="loader">
+    <div class="loader-mark">M<span>.</span></div>
+    <div class="loader-caption">A MOMENT FOR YOURSELF</div>
+    <div class="loader-progress"><span></span></div>
+  </div>
+
+  <div class="page-grain"></div>
+
+  <header class="header" id="header">
+    <a href="#top" class="logo">MONO<span>®</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#story">История</a>
+      <a href="#menu">Меню</a>
+      <a href="#space">Пространство</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <a href="#contacts" class="header-link">НАЙТИ НАС <span>↗</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=2200&q=90" alt="Бариста готовит свежий кофе">
+      </div>
+      <div class="hero-shade"></div>
+
+      <div class="hero-top">
+        <span>INDEPENDENT COFFEE HOUSE</span>
+        <span>EST. 2024 — MOSCOW</span>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow"><i></i> КОФЕЙНЯ ДЛЯ ТВОЕГО РИТМА</p>
+        <h1>ИСКУССТВО<br>БЫТЬ <em>ЗДЕСЬ.</em></h1>
+        <div class="hero-bottom">
+          <p>Остановись на мгновение.<br>Почувствуй вкус настоящего кофе.</p>
+          <a href="#story" class="hero-discover">
+            <span>ОТКРЫТЬ ИСТОРИЮ</span>
+            <b>↓</b>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-side-note">SLOW DOWN · BREW BETTER · FEEL MORE</div>
+      <div class="hero-counter">01 <span>/</span> 04</div>
+    </section>
+
+    <div class="ticker">
+      <div class="ticker-track">
+        <span>GOOD COFFEE, SLOW MOMENTS</span><i>✳</i>
+        <span>GOOD COFFEE, SLOW MOMENTS</span><i>✳</i>
+        <span>GOOD COFFEE, SLOW MOMENTS</span><i>✳</i>
+        <span>GOOD COFFEE, SLOW MOMENTS</span><i>✳</i>
+      </div>
+    </div>
+
+    <section class="story section" id="story">
+      <div class="section-meta reveal">
+        <span>01 — НАША ФИЛОСОФИЯ</span>
+        <span>THE ART OF EVERYDAY</span>
+      </div>
+
+      <div class="story-grid">
+        <div class="story-heading reveal">
+          <p class="eyebrow dark-eyebrow">A LITTLE MORE THAN COFFEE</p>
+          <h2>МАЛЕНЬКИЕ<br>МОМЕНТЫ.<br><em>БОЛЬШИЕ</em><br>ЧУВСТВА.</h2>
+        </div>
+
+        <div class="story-aside reveal">
+          <div class="story-number">M<span>.</span></div>
+          <p>Мы верим, что хороший кофе — это больше, чем напиток. Это пауза посреди большого дня, разговор без спешки и удовольствие замечать детали.</p>
+          <a href="#space" class="text-link">ПОЧУВСТВОВАТЬ АТМОСФЕРУ <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="story-photo reveal">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=2000&q=90" alt="Уютный интерьер кофейни" loading="lazy">
+        <div class="photo-caption"><span>OUR PLACE</span><span>МОМЕНТ, КОТОРЫЙ ПРИНАДЛЕЖИТ ТЕБЕ</span></div>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-meta reveal">
+        <span>02 — THE MENU</span>
+        <span>CRAFTED WITH CARE</span>
+      </div>
+
+      <div class="menu-intro reveal">
+        <div>
+          <p class="eyebrow dark-eyebrow">FIND YOUR PERFECT CUP</p>
+          <h2>ВКУС, КОТОРЫЙ<br><em>ЗАПОМИНАЕТСЯ.</em></h2>
+        </div>
+        <p>От насыщенного эспрессо до нежных молочных текстур. Выбирай настроение — мы позаботимся об остальном.</p>
+      </div>
+
+      <div class="menu-layout reveal">
+        <div class="menu-photo">
+          <img id="productImage" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=1500&q=90" alt="Капучино">
+          <span class="menu-photo-tag" id="productLabel">SIGNATURE DRINK — 01</span>
+          <span class="menu-photo-mark">M.</span>
+        </div>
+
+        <div class="menu-details">
+          <div class="menu-detail-top">
+            <span id="productIndex">01 / SIGNATURE</span>
+            <span>OUR COFFEE SELECTION</span>
+          </div>
+
+          <div class="product-main">
+            <p class="product-kicker">THE DAILY FAVORITE</p>
+            <h3 id="productName">КАПУЧИНО</h3>
+            <p id="productDescription">Насыщенный эспрессо, бархатистое молоко и идеальный баланс вкуса.</p>
+          </div>
+
+          <div class="product-price">
+            <strong id="productPrice">240 ₽</strong>
+            <span id="productVolume">200 ML</span>
+          </div>
+
+          <div class="menu-picker">
+            <p>ВЫБЕРИ СВОЙ НАПИТОК</p>
+
+            <button class="menu-choice active"
+              data-name="КАПУЧИНО"
+              data-description="Насыщенный эспрессо, бархатистое молоко и идеальный баланс вкуса."
+              data-price="240 ₽"
+              data-volume="200 ML"
+              data-index="01"
+              data-label="SIGNATURE DRINK — 01"
+              data-image="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=1500&q=90"
+              data-alt="Капучино"
+              aria-pressed="true">
+              <span>01</span><strong>КАПУЧИНО</strong><span>↗</span>
+            </button>
+
+            <button class="menu-choice"
+              data-name="ФЛЭТ УАЙТ"
+              data-description="Двойной эспрессо и тонкий слой молочной микропены. Яркий кофейный вкус."
+              data-price="260 ₽"
+              data-volume="180 ML"
+              data-index="02"
+              data-label="ESPRESSO SERIES — 02"
+              data-image="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=1500&q=90"
+              data-alt="Флэт уайт"
+              aria-pressed="false">
+              <span>02</span><strong>ФЛЭТ УАЙТ</strong><span>↗</span>
+            </button>
+
+            <button class="menu-choice"
+              data-name="ЛАТТЕ"
+              data-description="Мягкий эспрессо, нежное молоко и шелковистая текстура."
+              data-price="250 ₽"
+              data-volume="300 ML"
+              data-index="03"
+              data-label="MILK COLLECTION — 03"
+              data-image="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1500&q=90"
+              data-alt="Латте"
+              aria-pressed="false">
+              <span>03</span><strong>ЛАТТЕ</strong><span>↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <p class="demo-note">* ДЕМО-МЕНЮ. ПОЗИЦИИ И ЦЕНЫ МОЖНО ИЗМЕНИТЬ.</p>
+    </section>
+
+    <section class="manifesto">
+      <div class="manifesto-image">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=2200&q=90" alt="Кофе и кофейные зёрна" loading="lazy">
+      </div>
+      <div class="manifesto-overlay"></div>
+      <div class="manifesto-content reveal">
+        <span>NOT JUST ANOTHER COFFEE SHOP</span>
+        <h2>НЕ СПЕШИ.<br>ТВОЙ МОМЕНТ<br><em>УЖЕ НАСТУПИЛ.</em></h2>
+        <p>TAKE A BREATH. TAKE A SIP.</p>
+      </div>
+      <span class="manifesto-index">MONO — 2024</span>
+    </section>
+
+    <section class="space-section section" id="space">
+      <div class="section-meta reveal">
+        <span>03 — THE SPACE</span>
+        <span>DESIGNED TO FEEL GOOD</span>
+      </div>
+
+      <div class="space-heading reveal">
+        <h2>ПРОСТРАНСТВО<br>ДЛЯ <em>СВОИХ.</em></h2>
+        <p>Здесь можно быть собой. Работать, встречаться, читать или просто смотреть в окно с чашкой любимого кофе.</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="gallery-large reveal">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=90" alt="Интерьер кофейни" loading="lazy">
+          <figcaption><span>01 / THE PLACE</span><span>МЕСТО ВСТРЕЧИ</span></figcaption>
+        </figure>
+        <figure class="gallery-small reveal">
+          <img src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=1200&q=90" alt="Детали интерьера кофейни" loading="lazy">
+          <figcaption><span>02 / DETAILS</span><span>ВНИМАНИЕ К ДЕТАЛЯМ</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <span class="quote-mark">“</span>
+      <p class="reveal">Иногда всё, что тебе нужно — это хорошая чашка кофе и немного времени для себя.</p>
+      <span class="quote-author">A MONO STATE OF MIND</span>
+    </section>
+
+    <section class="contacts-section section" id="contacts">
+      <div class="section-meta reveal">
+        <span>04 — COME SAY HELLO</span>
+        <span>YOUR TABLE IS WAITING</span>
+      </div>
+
+      <div class="contacts-heading reveal">
+        <p class="eyebrow dark-eyebrow">FIND YOUR WAY TO US</p>
+        <h2>УВИДИМСЯ<br><em>ЗА КОФЕ?</em></h2>
+      </div>
+
+      <div class="contacts-grid">
+        <div class="contacts-note reveal">
+          <p>Забегай за любимым напитком. Будем рады разделить с тобой хороший момент.</p>
+          <a href="https://yandex.ru/maps/" target="_blank" rel="noopener" class="contact-cta">ПОСТРОИТЬ МАРШРУТ <span>↗</span></a>
+        </div>
+
+        <div class="contact-info reveal">
+          <div><span>АДРЕС</span><p>Москва, ул. Примерная, 10</p></div>
+          <div><span>ВРЕМЯ РАБОТЫ</span><p>Ежедневно · 09:00 — 21:00</p></div>
+          <div><span>ТЕЛЕФОН</span><p>+7 (900) 000-00-00</p></div>
+          <p class="contact-demo">ДЕМО-КОНТАКТЫ — ЗАМЕНИТЕ ДАННЫЕ ПЕРЕД ПУБЛИКАЦИЕЙ</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <a href="#top" class="footer-logo">MONO<span>®</span></a>
+      <p>COFFEE IS A MOMENT.<br>MAKE IT YOURS.</p>
+      <a href="#top" class="back-top">НАЗАД НАВЕРХ ↑</a>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> MONO ATELIER</span>
+      <span>MADE FOR SLOW MOMENTS</span>
+      <span>EST. 2024 — MOSCOW</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script type="importmap">
+{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}
+</script>
+<script type="module" src="js/hero3d.js"></script>
+</body>
+</html>
